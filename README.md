@@ -39,5 +39,4 @@ GitHub Pages serves `main` from the repository root. Push to `main` to deploy.
   then simulates success. Point it at a real endpoint before launch.
 - **Metrics in the "Enterprise scale" section are placeholders**, labelled
   `ILLUSTRATIVE` with a disclaimer. Replace with real figures or keep the framing.
-- `Sign In` and the resource links resolve to `#contact` — no auth app or
-  articles exist yet.
+- The resource links resolve to `#contact` — no articles exist yet.
