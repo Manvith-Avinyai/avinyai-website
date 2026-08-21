@@ -1,0 +1,21 @@
+# Local-only source and archive material — not part of the published site
+/Avinyai Logos/
+/Website/
+/_backup_v1/
+
+# Brand exports: publish only the two SVGs the site references
+assets/logos/*
+!assets/logos/avinyai-mark.svg
+!assets/logos/avinyai-wordmark.svg
+
+# Imagery: publish only the processed hero backdrop.
+# The full-resolution source (hero.jpeg) and the unused stock renders stay local.
+assets/images/*
+!assets/images/hero-hall.webp
+!assets/images/hero-hall.jpg
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

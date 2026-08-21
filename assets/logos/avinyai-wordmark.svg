@@ -1,0 +1,27 @@
+<svg width="3894" height="379" viewBox="0 0 3894 379" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M715.317 2.43899H634.433L830.865 374.119H894.417L1098.55 2.43899H1013.82L863.604 283.607L715.317 2.43899Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M1447.12 0.513184H1370.09V377.971H1447.12V0.513184Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M1770.66 0.513184V374.119H1834.21V104.507L2107.67 374.119H2182.78V2.43899L2107.67 0.513184V272.052L1834.21 0.513184H1770.66Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M2544.83 0.513184L2462.02 2.43899L2654.6 225.832V374.119H2729.71V225.832L2922.29 2.43899H2829.85L2691.19 171.91L2544.83 0.513184Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M3351.74 0.513184H3282.41L3078.28 374.119H3157.24L3317.08 83.3228L3474.99 374.119H3557.8L3351.74 0.513184Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M3892.89 0.513184L3806.23 2.43899V374.119H3892.89V0.513184Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M203.053 2.43899L0.84375 374.119H75.9501L233.866 85.2486L393.708 374.119H463.037L272.382 2.43899H203.053Z" fill="url(#avinyaiPlatinum)"/>
+<path d="M715.317 2.43899H634.433L830.865 374.119H894.417L1098.55 2.43899H1013.82L863.604 283.607L715.317 2.43899Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<path d="M1447.12 0.513184H1370.09V377.971H1447.12V0.513184Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<path d="M1770.66 0.513184V374.119H1834.21V104.507L2107.67 374.119H2182.78V2.43899L2107.67 0.513184V272.052L1834.21 0.513184H1770.66Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<path d="M2544.83 0.513184L2462.02 2.43899L2654.6 225.832V374.119H2729.71V225.832L2922.29 2.43899H2829.85L2691.19 171.91L2544.83 0.513184Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<path d="M3351.74 0.513184H3282.41L3078.28 374.119H3157.24L3317.08 83.3228L3474.99 374.119H3557.8L3351.74 0.513184Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<path d="M3892.89 0.513184L3806.23 2.43899V374.119H3892.89V0.513184Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<path d="M203.053 2.43899L0.84375 374.119H75.9501L233.866 85.2486L393.708 374.119H463.037L272.382 2.43899H203.053Z" stroke="url(#avinyaiPlatinum)" stroke-width="6"/>
+<ellipse cx="231.938" cy="279.754" rx="38.5161" ry="38.5161" fill="url(#avinyaiPlatinum)"/>
+<ellipse cx="3317.08" cy="275.903" rx="38.5161" ry="38.5161" fill="url(#avinyaiPlatinum)"/>
+<defs>
+<linearGradient id="avinyaiPlatinum" x1="1946.87" y1="0.513184" x2="1946.87" y2="377.971" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8F7F4"/>
+<stop offset="0.2" stop-color="#E8E6E2"/>
+<stop offset="0.409187" stop-color="#C2C0BB"/>
+<stop offset="0.512721" stop-color="#D4D1CC"/>
+<stop offset="0.879519" stop-color="#8B8883"/>
+</linearGradient>
+</defs>
+</svg>
