@@ -5,7 +5,7 @@
   /* Formspree endpoint. If this is ever emptied, the form falls back to opening
      the visitor's mail client rather than reporting a success it did not achieve. */
   var ENDPOINT = 'https://formspree.io/f/mvkoprny';
-  var FALLBACK_EMAIL = 'hello@avinyai.com';
+  var FALLBACK_EMAIL = 'kishore@avinyai.com';
 
   const form = document.getElementById('contactForm');
   if (!form) return;
