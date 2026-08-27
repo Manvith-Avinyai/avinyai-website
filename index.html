@@ -3,19 +3,50 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Avinyai — Identity, Zero Trust & AI Governance for the Enterprise</title>
-<meta name="description" content="Avinyai unifies identity, access, security and AI governance into one intelligent security layer for modern enterprises. Secure every identity, protect every connection, govern every AI agent.">
-<meta name="robots" content="index, follow">
+
+<title>Avinyai | Identity Security, Zero Trust &amp; AI Governance</title>
+<meta name="description" content="Avinyai unifies identity, access, Zero Trust and AI governance in one control plane — securing every identity, every connection and every AI agent.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://avinyai.com/">
+<meta name="theme-color" content="#050914">
+<meta name="author" content="Avinyai">
 
+<!-- Open Graph -->
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Avinyai">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://avinyai.com/">
-<meta property="og:title" content="Avinyai — Identity, Zero Trust & AI Governance">
+<meta property="og:title" content="Avinyai | Identity Security, Zero Trust &amp; AI Governance">
 <meta property="og:description" content="One identity layer for people, machines and AI agents. Identity, access, Zero Trust and AI governance in a single control plane.">
+<meta property="og:image" content="https://avinyai.com/assets/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avinyai — secure every identity, govern every AI agent.">
 
+<!-- X / Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Avinyai | Identity Security, Zero Trust &amp; AI Governance">
+<meta name="twitter:description" content="One identity layer for people, machines and AI agents. Identity, access, Zero Trust and AI governance in a single control plane.">
+<meta name="twitter:image" content="https://avinyai.com/assets/images/og-cover.jpg">
+<meta name="twitter:image:alt" content="Avinyai — secure every identity, govern every AI agent.">
+
+<!-- Icons -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Fonts: preconnect, then load without blocking first paint -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=Inter+Tight:wght@500;550;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=Inter+Tight:wght@500;550;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=Inter+Tight:wght@500;550;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<noscript>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=Inter+Tight:wght@500;550;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+</noscript>
 
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/layout.css">
@@ -26,11 +57,56 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Avinyai",
-  "url": "https://avinyai.com/",
-  "email": "hello@avinyai.com",
-  "description": "Enterprise identity security, Zero Trust architecture and AI governance."
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://avinyai.com/#organization",
+      "name": "Avinyai",
+      "url": "https://avinyai.com/",
+      "email": "hello@avinyai.com",
+      "description": "Avinyai unifies identity, access, security and AI governance into one intelligent security layer for modern enterprises.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://avinyai.com/assets/icons/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://avinyai.com/assets/images/og-cover.jpg",
+      "sameAs": ["https://www.linkedin.com/company/avinyai"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "hello@avinyai.com",
+        "availableLanguage": "English"
+      },
+      "knowsAbout": [
+        "Identity and access management",
+        "Zero Trust architecture",
+        "Cloud security",
+        "Identity governance",
+        "AI agent security",
+        "Enterprise AI governance"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://avinyai.com/#website",
+      "url": "https://avinyai.com/",
+      "name": "Avinyai",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://avinyai.com/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://avinyai.com/#webpage",
+      "url": "https://avinyai.com/",
+      "name": "Avinyai | Identity Security, Zero Trust & AI Governance",
+      "description": "Avinyai unifies identity, access, Zero Trust and AI governance in one control plane.",
+      "isPartOf": { "@id": "https://avinyai.com/#website" },
+      "about": { "@id": "https://avinyai.com/#organization" },
+      "primaryImageOfPage": "https://avinyai.com/assets/images/og-cover.jpg"
+    }
+  ]
 }
 </script>
 </head>
@@ -43,8 +119,8 @@
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a class="brand" href="#top" aria-label="Avinyai home">
-      <img class="brand__mark" src="assets/logos/avinyai-mark.svg" alt="" onerror="this.remove()">
-      <img class="brand__word" src="assets/logos/avinyai-wordmark.svg" alt="Avinyai"
+      <img class="brand__mark" src="assets/logos/avinyai-mark.svg" alt="" width="3586" height="3275" decoding="async" onerror="this.remove()">
+      <img class="brand__word" src="assets/logos/avinyai-wordmark.svg" alt="Avinyai" width="3894" height="379" decoding="async"
            onerror="this.insertAdjacentHTML('afterend','<span class=&quot;brand__fallback&quot;>AVINYAI</span>');this.remove()">
     </a>
 
@@ -1065,7 +1141,7 @@
         </span>
         <span>
           <span class="res__kicker">Guide</span>
-          <span class="res__title">The Enterprise Guide to AI Identity</span>
+          <h3 class="res__title">The Enterprise Guide to AI Identity</h3>
           <span class="res__meta">How to issue, scope and revoke identities for non-human actors &mdash; and what breaks when you don't.</span>
         </span>
         <span class="res__go" aria-hidden="true">&rarr;</span>
@@ -1081,7 +1157,7 @@
         </span>
         <span>
           <span class="res__kicker">Field note</span>
-          <span class="res__title">Zero Trust in an Agentic World</span>
+          <h3 class="res__title">Zero Trust in an Agentic World</h3>
           <span class="res__meta">Continuous verification when the requester is software that can rewrite its own plan mid-task.</span>
         </span>
         <span class="res__go" aria-hidden="true">&rarr;</span>
@@ -1101,7 +1177,7 @@
         </span>
         <span>
           <span class="res__kicker">Technical paper</span>
-          <span class="res__title">Securing AI Agents at Scale</span>
+          <h3 class="res__title">Securing AI Agents at Scale</h3>
           <span class="res__meta">Reference architecture for agent brokers, scoped credentials and immutable action audit.</span>
         </span>
         <span class="res__go" aria-hidden="true">&rarr;</span>
@@ -1218,8 +1294,8 @@
     <div class="foot__grid">
       <div class="foot__brand">
         <a class="brand" href="#top" aria-label="Avinyai home">
-          <img class="brand__mark" src="assets/logos/avinyai-mark.svg" alt="" style="height:30px" onerror="this.remove()">
-          <img class="brand__word" src="assets/logos/avinyai-wordmark.svg" alt="Avinyai" style="height:19px"
+          <img class="brand__mark" src="assets/logos/avinyai-mark.svg" alt="" width="3586" height="3275" decoding="async" style="height:30px" onerror="this.remove()">
+          <img class="brand__word" src="assets/logos/avinyai-wordmark.svg" alt="Avinyai" width="3894" height="379" decoding="async" style="height:19px"
                onerror="this.insertAdjacentHTML('afterend','<span class=&quot;brand__fallback&quot;>AVINYAI</span>');this.remove()">
         </a>
         <p>One identity layer for people, machines and AI agents.</p>

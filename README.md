@@ -3,7 +3,7 @@
 Enterprise identity, Zero Trust and AI governance landing page.
 Static site: no build step, no dependencies, no framework.
 
-**Live:** https://manvith-avinyai.github.io/avinyai-website/
+**Live:** https://avinyai.com/
 
 ## Structure
 
@@ -31,7 +31,15 @@ python -m http.server 8000
 ## Deployment
 
 GitHub Pages serves `main` from the repository root. Push to `main` to deploy.
-`.nojekyll` disables Jekyll processing.
+`.nojekyll` disables Jekyll processing; `CNAME` binds the custom domain.
+
+## SEO
+
+Canonical, Open Graph, Twitter card and JSON-LD all reference
+`https://avinyai.com/`. If the domain ever changes, update those in
+`index.html` plus `robots.txt`, `sitemap.xml` and `llms.txt`.
+
+`sitemap.xml` carries a `lastmod` date — refresh it on meaningful content changes.
 
 ## Known gaps
 

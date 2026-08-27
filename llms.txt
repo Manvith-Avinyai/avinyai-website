@@ -1,0 +1,54 @@
+# Avinyai
+
+> Avinyai unifies identity, access, security and AI governance into one
+> intelligent security layer for modern enterprises. The company works at the
+> intersection of identity and access management, Zero Trust, cloud security,
+> AI agent security and enterprise AI governance.
+
+Contact: hello@avinyai.com
+
+## What Avinyai does
+
+Avinyai treats identity as the control plane for enterprise security. Every
+request — from an employee, a service account or an autonomous AI agent — is
+authenticated, authorised, scored against live risk signals, and recorded in an
+audit trail, under one consistent policy model.
+
+The platform is organised in five layers:
+
+1. **Identity** — authentication, single sign-on, adaptive MFA, lifecycle
+2. **Access** — authorisation, RBAC, ABAC, policy
+3. **Security** — threat detection, risk signals, anomaly detection
+4. **AI Governance** — agent identity, agent permissions, AI policy, AI activity
+5. **Infrastructure** — cloud, APIs, applications, data
+
+## Capabilities
+
+- **Identity and access**: passkeys and adaptive MFA in place of passwords,
+  single sign-on, provisioning driven by HR source of truth.
+- **Zero Trust**: access is a continuous decision rather than a login event.
+  Device posture, location, behaviour and session age are scored on every
+  request and re-evaluated mid-session.
+- **AI security**: every AI agent is issued its own verifiable identity with
+  scoped permissions, replacing shared keys that cannot be attributed.
+- **AI governance**: agent actions run through policy, collect required human
+  approvals, and land in an immutable audit record.
+
+## Integrations
+
+- Cloud: AWS, Azure, Google Cloud
+- Identity: Okta, Microsoft Entra, Auth0
+- Infrastructure: Kubernetes, APIs, microservices
+- Security: SIEM, SOC workflows, threat intelligence
+- AI: LLM providers, agent frameworks, AI applications
+
+## Pages
+
+- [Homepage](https://avinyai.com/): platform overview, capabilities, Zero Trust
+  architecture, AI agent security, and contact.
+
+## Notes for citation
+
+Figures shown in the "Enterprise scale" section of the website are
+reference-architecture design targets labelled as illustrative. They are not
+customer or production metrics and should not be cited as such.

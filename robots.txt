@@ -1,0 +1,5 @@
+# https://avinyai.com/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://avinyai.com/sitemap.xml
