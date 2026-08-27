@@ -43,8 +43,10 @@ Canonical, Open Graph, Twitter card and JSON-LD all reference
 
 ## Known gaps
 
-- **The contact form has no backend.** `js/contact-form.js` validates input and
-  then simulates success. Point it at a real endpoint before launch.
+- **The contact form needs a Formspree endpoint.** Set `ENDPOINT` at the top of
+  `js/contact-form.js` to your `https://formspree.io/f/<id>` URL. Until it is
+  set, submissions fall back to opening the visitor's mail client — the form
+  never reports a success it did not achieve.
 - **Metrics in the "Enterprise scale" section are placeholders**, labelled
   `ILLUSTRATIVE` with a disclaimer. Replace with real figures or keep the framing.
 - The resource links resolve to `#contact` — no articles exist yet.

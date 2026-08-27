@@ -1270,9 +1270,11 @@
           <div class="field__error" id="err-message"></div>
         </div>
 
+        <!-- _gotcha is Formspree's honeypot field name, so bots are filtered
+             both here and server-side. -->
         <div class="sr-only" aria-hidden="true">
-          <label for="website">Leave blank</label>
-          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          <label for="_gotcha">Leave blank</label>
+          <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
         </div>
 
         <button class="btn btn--primary btn--lg" type="submit" id="submitBtn">

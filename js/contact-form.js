@@ -1,6 +1,12 @@
-/* Contact form: inline validation + submit handling ------------------------ */
+/* Contact form: inline validation + delivery ------------------------------- */
 (function () {
   'use strict';
+
+  /* Paste the Formspree endpoint here to switch delivery on, e.g.
+     'https://formspree.io/f/xbljgqwe'. While it is empty the form falls back to
+     opening the visitor's mail client — never a silent success. */
+  var ENDPOINT = '';
+  var FALLBACK_EMAIL = 'hello@avinyai.com';
 
   const form = document.getElementById('contactForm');
   if (!form) return;
@@ -37,6 +43,67 @@
     status.className = 'form__status is-visible ' + kind;
   }
 
+  function setBusy(busy) {
+    button.disabled = busy;
+    label.textContent = busy ? 'Sending…' : 'Request a Conversation';
+  }
+
+  function values() {
+    return {
+      name: form.elements.name.value.trim(),
+      email: form.elements.email.value.trim(),
+      company: form.elements.company.value.trim(),
+      role: form.elements.role.value,
+      message: form.elements.message.value.trim()
+    };
+  }
+
+  /* No endpoint configured yet — hand the enquiry to the visitor's mail client
+     rather than pretending it was delivered. */
+  function mailtoFallback(v) {
+    const body = [
+      'Name: ' + v.name,
+      'Work email: ' + v.email,
+      'Company: ' + v.company,
+      'Role: ' + v.role,
+      '',
+      v.message
+    ].join('\n');
+
+    window.location.href = 'mailto:' + FALLBACK_EMAIL +
+      '?subject=' + encodeURIComponent('Enquiry from ' + v.company) +
+      '&body=' + encodeURIComponent(body);
+
+    setStatus('Opening your email client to send this to ' + FALLBACK_EMAIL +
+              '. If nothing happens, email us there directly.', 'is-ok');
+  }
+
+  async function send(v) {
+    setBusy(true);
+    status.className = 'form__status';
+
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(v)
+      });
+
+      if (res.ok) {
+        form.reset();
+        setStatus('Thank you — your request is with our security team. Expect a reply within one business day.', 'is-ok');
+      } else {
+        const data = await res.json().catch(() => null);
+        const detail = data && data.errors && data.errors.length ? data.errors[0].message : null;
+        setStatus(detail || 'That did not send. Please try again, or email ' + FALLBACK_EMAIL + '.', 'is-err');
+      }
+    } catch (err) {
+      setStatus('That did not send — check your connection, or email ' + FALLBACK_EMAIL + '.', 'is-err');
+    } finally {
+      setBusy(false);
+    }
+  }
+
   Object.keys(RULES).forEach(name => {
     const input = form.elements[name];
     if (!input) return;
@@ -51,11 +118,9 @@
     event.preventDefault();
 
     /* Honeypot: silently accept and drop obvious bot submissions. */
-    if (form.elements.website && form.elements.website.value) return;
+    if (form.elements._gotcha && form.elements._gotcha.value) return;
 
-    const names = Object.keys(RULES);
-    const valid = names.map(name => check(name, true)).every(Boolean);
-
+    const valid = Object.keys(RULES).map(name => check(name, true)).every(Boolean);
     if (!valid) {
       setStatus('Please complete the highlighted fields.', 'is-err');
       const firstBad = form.querySelector('.field.is-invalid input, .field.is-invalid select, .field.is-invalid textarea');
@@ -63,16 +128,8 @@
       return;
     }
 
-    button.disabled = true;
-    label.textContent = 'Sending…';
-    status.className = 'form__status';
-
-    /* No backend is wired up yet — swap this for the real endpoint. */
-    setTimeout(() => {
-      button.disabled = false;
-      label.textContent = 'Request a Conversation';
-      form.reset();
-      setStatus('Thank you — your request is with our security team. Expect a reply within one business day.', 'is-ok');
-    }, 700);
+    const v = values();
+    if (ENDPOINT) send(v);
+    else mailtoFallback(v);
   });
 })();
