@@ -43,10 +43,11 @@ Canonical, Open Graph, Twitter card and JSON-LD all reference
 
 ## Known gaps
 
-- **The contact form needs a Formspree endpoint.** Set `ENDPOINT` at the top of
-  `js/contact-form.js` to your `https://formspree.io/f/<id>` URL. Until it is
-  set, submissions fall back to opening the visitor's mail client — the form
-  never reports a success it did not achieve.
+- The contact form posts to Formspree (`ENDPOINT` at the top of
+  `js/contact-form.js`). It must be sent **form-encoded** — Formspree rejects a
+  JSON body on this plan with `Bad form post request`. If the endpoint is ever
+  cleared, the form falls back to composing a mailto rather than reporting a
+  success it did not achieve.
 - **Metrics in the "Enterprise scale" section are placeholders**, labelled
   `ILLUSTRATIVE` with a disclaimer. Replace with real figures or keep the framing.
 - The resource links resolve to `#contact` — no articles exist yet.

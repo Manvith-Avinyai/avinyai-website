@@ -2,10 +2,9 @@
 (function () {
   'use strict';
 
-  /* Paste the Formspree endpoint here to switch delivery on, e.g.
-     'https://formspree.io/f/xbljgqwe'. While it is empty the form falls back to
-     opening the visitor's mail client — never a silent success. */
-  var ENDPOINT = '';
+  /* Formspree endpoint. If this is ever emptied, the form falls back to opening
+     the visitor's mail client rather than reporting a success it did not achieve. */
+  var ENDPOINT = 'https://formspree.io/f/mvkoprny';
   var FALLBACK_EMAIL = 'hello@avinyai.com';
 
   const form = document.getElementById('contactForm');
@@ -82,11 +81,16 @@
     setBusy(true);
     status.className = 'form__status';
 
+    /* Form-encoded, not JSON: Formspree rejects a JSON body with
+       "Bad form post request" on this plan. _subject titles the notification. */
+    const body = new URLSearchParams(v);
+    body.set('_subject', 'Website enquiry — ' + v.company);
+
     try {
       const res = await fetch(ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(v)
+        headers: { Accept: 'application/json' },
+        body: body
       });
 
       if (res.ok) {
