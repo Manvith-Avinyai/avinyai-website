@@ -1,18 +1,30 @@
-# Avinyai — landing page
+# Avinyai — website
 
-Enterprise identity, Zero Trust and AI governance landing page.
-Static site: no build step, no dependencies, no framework.
+Two business lines: Identity & Cybersecurity Services, and AI Platforms &
+Solutions. Static site, no dependencies, no framework.
 
 **Live:** https://avinyai.com/
 
-## Structure
+## Editing
+
+Page content lives in `src/`. The shared head, navigation and footer live in
+`build.py`. Edit those, then regenerate and commit the output:
+
+```bash
+python build.py
+```
+
+That writes the eight `*.html` files at the repo root, which is what GitHub
+Pages serves. **Do not edit the root HTML files directly** — the next build
+overwrites them.
 
 ```
-index.html            single page; section diagrams are inline SVG
+build.py              shared head / nav / footer + page list
+src/*.html            per-page body content
 css/tokens.css        palette, type scale, motion easings
 css/layout.css        shell, sticky nav, footer, scroll reveal
 css/components.css    buttons, forms, shared SVG diagram primitives
-css/sections.css      per-section editorial layouts
+css/sections.css      per-section layouts
 css/responsive.css    1440 / 1280 / 1024 / 768 / 390 + reduced-motion
 js/*.js               one module per behaviour, each self-initialising
 ```
@@ -21,8 +33,6 @@ Diagram motion is a single technique throughout — a short dash travelling a
 path via `stroke-dashoffset` — so every diagram reads as one system.
 
 ## Local development
-
-Open `index.html` directly, or serve the folder:
 
 ```bash
 python -m http.server 8000
@@ -33,13 +43,30 @@ python -m http.server 8000
 GitHub Pages serves `main` from the repository root. Push to `main` to deploy.
 `.nojekyll` disables Jekyll processing; `CNAME` binds the custom domain.
 
+## Messaging guardrails
+
+From the August 2026 content blueprint. These are positioning constraints, not
+style preferences:
+
+- Identity and cybersecurity are **services** — advisory, implementation,
+  managed operations. Do not imply a proprietary Avinyai IAM, Zero Trust or
+  security control-plane product.
+- Reserve "platform" for the AI Communications Platform and other technology
+  Avinyai actually develops.
+- CliniqVoice is a product **built on** the AI Communications Platform, not the
+  platform itself.
+- No "Request a Demo" CTAs where no product demo exists — use "Talk to Us",
+  "Start a Conversation" or a service-specific CTA.
+- Do not reintroduce illustrative platform metrics or simulated product UI that
+  could read as production product claims.
+
 ## SEO
 
-Canonical, Open Graph, Twitter card and JSON-LD all reference
-`https://avinyai.com/`. If the domain ever changes, update those in
-`index.html` plus `robots.txt`, `sitemap.xml` and `llms.txt`.
+Canonical, Open Graph, Twitter card and JSON-LD are generated per page in
+`build.py` and all reference `https://avinyai.com`. If the domain changes,
+update `SITE` in `build.py` plus `robots.txt`, `sitemap.xml` and `llms.txt`.
 
-`sitemap.xml` carries a `lastmod` date — refresh it on meaningful content changes.
+`sitemap.xml` carries `lastmod` dates — refresh on meaningful content changes.
 
 ## Known gaps
 
@@ -48,6 +75,9 @@ Canonical, Open Graph, Twitter card and JSON-LD all reference
   JSON body on this plan with `Bad form post request`. If the endpoint is ever
   cleared, the form falls back to composing a mailto rather than reporting a
   success it did not achieve.
-- **Metrics in the "Enterprise scale" section are placeholders**, labelled
-  `ILLUSTRATIVE` with a disclaimer. Replace with real figures or keep the framing.
-- The resource links resolve to `#contact` — no articles exist yet.
+- **CliniqVoice availability is unconfirmed.** cliniqvoice.com is a "Coming
+  Soon" page, so the product is labelled *Launching soon* rather than the
+  blueprint's *NOW AVAILABLE*. Change the `badge` text in `src/home.html` and
+  `src/products.html` once it actually ships.
+- Insights has no articles yet — the page lists topics and routes to contact.
+- Privacy and Terms footer links have no destinations yet.

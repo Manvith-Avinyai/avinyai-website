@@ -76,25 +76,6 @@
 }
 .chip--violet { color: #C4AFFC; border-color: rgba(139, 92, 246, 0.28); background: var(--violet-dim); }
 
-/* Status pills used inside diagrams */
-.status {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  padding: 4px 9px;
-  border-radius: 3px;
-  border: 1px solid currentColor;
-}
-.status::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
-.status--allow { color: var(--green); background: rgba(52, 211, 153, 0.09); }
-.status--challenge { color: var(--amber); background: rgba(240, 178, 58, 0.09); }
-.status--deny { color: var(--red); background: rgba(240, 89, 107, 0.09); }
-.status--idle { color: var(--ink-3); background: transparent; }
-
 /* ---- Diagram primitives ----------------------------------------------- */
 .diagram {
   position: relative;
@@ -160,49 +141,6 @@
 @keyframes blip {
   0%, 100% { opacity: 0.25; }
   50% { opacity: 1; }
-}
-
-/* Verdict groups inside the risk-engine diagram */
-.risk-out { transition: opacity var(--t) var(--ease); }
-.is-cycling .risk-out { opacity: 0.34; }
-.is-cycling .risk-out.is-on { opacity: 1; }
-.risk-out.is-on rect { filter: drop-shadow(0 0 10px rgba(91, 140, 255, 0.28)); }
-
-/* ---- Mobile vertical flow (stands in for wide diagrams) --------------- */
-.vflow { display: none; }
-
-/* ---- Metric tiles ----------------------------------------------------- */
-.metrics {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--line);
-  border-left: 1px solid var(--line);
-}
-.metric {
-  padding: 28px 26px;
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.metric__value {
-  font-family: var(--display);
-  font-size: clamp(1.5rem, 2.6vw, 2.125rem);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  color: var(--ink);
-}
-.metric__unit { color: #7FA5FF; }
-.metric__label {
-  margin-top: 8px;
-  font-size: 0.8125rem;
-  color: var(--ink-2);
-}
-.metric__note {
-  margin-top: 4px;
-  font-family: var(--mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--ink-3);
 }
 
 /* ---- Form ------------------------------------------------------------- */

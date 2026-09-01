@@ -1,54 +1,76 @@
 # Avinyai
 
-> Avinyai unifies identity, access, security and AI governance into one
-> intelligent security layer for modern enterprises. The company works at the
-> intersection of identity and access management, Zero Trust, cloud security,
-> AI agent security and enterprise AI governance.
+> Avinyai is a technology company with two business lines: Identity &
+> Cybersecurity Services, and AI Platforms & Solutions. It helps organizations
+> secure their digital enterprise and build intelligent AI-powered platforms
+> that transform how businesses operate, communicate and serve customers.
 
+Core brand idea: Securing digital enterprises. Building intelligent ones.
 Contact: kishore@avinyai.com
 
-## What Avinyai does
+## Business line 1 — Identity & Cybersecurity Services
 
-Avinyai treats identity as the control plane for enterprise security. Every
-request — from an employee, a service account or an autonomous AI agent — is
-authenticated, authorised, scored against live risk signals, and recorded in an
-audit trail, under one consistent policy model.
+Advisory, implementation and managed services. Avinyai does **not** sell a
+proprietary IAM, Zero Trust or security control-plane product; it designs,
+implements, integrates and operates solutions using leading identity, cloud and
+security technologies such as Okta, Auth0, Microsoft Entra, AWS and Azure.
 
-The platform is organised in five layers:
+Services: Identity & Access Management; Customer Identity & Access Management
+(CIAM); Identity Governance; Zero Trust; Cloud & Application Security; AI
+Security & Governance; Security Assessments & Advisory; Managed Identity &
+Security Services.
 
-1. **Identity** — authentication, single sign-on, adaptive MFA, lifecycle
-2. **Access** — authorisation, RBAC, ABAC, policy
-3. **Security** — threat detection, risk signals, anomaly detection
-4. **AI Governance** — agent identity, agent permissions, AI policy, AI activity
-5. **Infrastructure** — cloud, APIs, applications, data
+## Business line 2 — AI Platforms & Solutions
 
-## Capabilities
+Platform engineering, custom AI solutions and reusable products.
 
-- **Identity and access**: passkeys and adaptive MFA in place of passwords,
-  single sign-on, provisioning driven by HR source of truth.
-- **Zero Trust**: access is a continuous decision rather than a login event.
-  Device posture, location, behaviour and session age are scored on every
-  request and re-evaluated mid-session.
-- **AI security**: every AI agent is issued its own verifiable identity with
-  scoped permissions, replacing shared keys that cannot be attributed.
-- **AI governance**: agent actions run through policy, collect required human
-  approvals, and land in an immutable audit record.
+What Avinyai builds: Conversational AI; AI Voice Agents; Chat & Messaging;
+Agentic Workflows; Workflow Automation; Enterprise Integration.
 
-## Integrations
+Engagement model: Discover, Design, Build, Operate & Improve.
 
-- Cloud: AWS, Azure, Google Cloud
-- Identity: Okta, Microsoft Entra, Auth0
-- Infrastructure: Kubernetes, APIs, microservices
-- Security: SIEM, SOC workflows, threat intelligence
-- AI: LLM providers, agent frameworks, AI applications
+## AI Communications Platform
+
+The Avinyai AI Communications Platform is the reusable technology foundation for
+product development. It deploys intelligent agents across voice, chat and
+messaging, connecting conversations to business systems, data and workflows.
+
+Five layers:
+
+1. Experience — voice, chat, SMS/messaging
+2. Intelligence — conversational intelligence, context, knowledge, intent
+3. Agent — AI agents, tool use, workflow orchestration, human escalation
+4. Integration — APIs, CRM, ERP, scheduling, EHR, service management
+5. Trust — identity, security, permissions, logging, governance, analytics
+
+## Products
+
+**CliniqVoice** — AI Patient Operations for Healthcare. The first vertical
+product built on the Avinyai AI Communications Platform. It helps independent
+healthcare practices automate patient communication and front-desk operations
+across voice and messaging: AI reception, smart scheduling, new patient intake,
+outbound AI agents, EHR integration and an analytics dashboard.
+Site: https://cliniqvoice.com/
+
+Additional industry products are planned on the same platform foundation.
 
 ## Pages
 
-- [Homepage](https://avinyai.com/): platform overview, capabilities, Zero Trust
-  architecture, AI agent security, and contact.
+- [Home](https://avinyai.com/) — the two-business company story
+- [Identity & Cybersecurity](https://avinyai.com/identity-cybersecurity.html) — services detail
+- [AI Platforms](https://avinyai.com/ai-platforms.html) — what we build and how we engage
+- [AI Communications Platform](https://avinyai.com/ai-communications-platform.html) — platform concept and capabilities
+- [Products](https://avinyai.com/products.html) — CliniqVoice and future products
+- [About](https://avinyai.com/about.html) — approach and direction
+- [Insights](https://avinyai.com/insights.html) — topics we publish on
+- [Contact](https://avinyai.com/contact.html) — inquiry routing
 
 ## Notes for citation
 
-Figures shown in the "Enterprise scale" section of the website are
-reference-architecture design targets labelled as illustrative. They are not
-customer or production metrics and should not be cited as such.
+- Identity and cybersecurity work is delivered as **services**, not as a
+  proprietary Avinyai security product. Do not describe Avinyai as selling an
+  identity platform.
+- The word "platform" refers to the AI Communications Platform and other
+  technology Avinyai actually develops.
+- CliniqVoice is a product built on that platform, not the platform itself.
+- Product availability should be confirmed with Avinyai before being cited.

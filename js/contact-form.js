@@ -19,7 +19,7 @@
     name: v => (v.trim().length >= 2 ? '' : 'Enter your full name.'),
     email: v => (EMAIL.test(v.trim()) ? '' : 'Enter a valid work email address.'),
     company: v => (v.trim().length >= 2 ? '' : 'Company is required.'),
-    role: v => (v ? '' : 'Select the role that fits best.'),
+    interest: v => (v ? '' : 'Select the closest inquiry type.'),
     message: v => (v.trim().length >= 12 ? '' : 'A sentence or two about your environment helps us route this.')
   };
 
@@ -44,7 +44,7 @@
 
   function setBusy(busy) {
     button.disabled = busy;
-    label.textContent = busy ? 'Sending…' : 'Request a Conversation';
+    label.textContent = busy ? 'Sending…' : 'Start a Conversation';
   }
 
   function values() {
@@ -52,7 +52,7 @@
       name: form.elements.name.value.trim(),
       email: form.elements.email.value.trim(),
       company: form.elements.company.value.trim(),
-      role: form.elements.role.value,
+      interest: form.elements.interest.value,
       message: form.elements.message.value.trim()
     };
   }
@@ -64,7 +64,7 @@
       'Name: ' + v.name,
       'Work email: ' + v.email,
       'Company: ' + v.company,
-      'Role: ' + v.role,
+      'Inquiry type: ' + v.interest,
       '',
       v.message
     ].join('\n');
@@ -95,7 +95,7 @@
 
       if (res.ok) {
         form.reset();
-        setStatus('Thank you — your request is with our security team. Expect a reply within one business day.', 'is-ok');
+        setStatus('Thank you — we have your enquiry and will route it to the right team. Expect a reply within one business day.', 'is-ok');
       } else {
         const data = await res.json().catch(() => null);
         const detail = data && data.errors && data.errors.length ? data.errors[0].message : null;
