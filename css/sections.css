@@ -111,6 +111,41 @@
     radial-gradient(50% 70% at 88% 10%, rgba(139, 92, 246, 0.07), transparent 66%);
 }
 .phero--tight { padding-bottom: 60px; }
+
+/* Optional photographic backdrop. Copy is left-aligned here, so the scrim is
+   weighted left and the image keeps its light on the right. */
+.phero--image {
+  border-bottom: 0;
+  isolation: isolate;   /* keep the z-index:-1 backdrop above this section background */
+  background: none;
+  overflow: hidden;
+}
+.phero__backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+.phero__backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 50%;
+}
+.phero__backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(126, 158, 205, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(126, 158, 205, 0.05) 1px, transparent 1px),
+    linear-gradient(100deg, rgba(5, 9, 20, 0.96) 0%, rgba(5, 9, 20, 0.88) 38%, rgba(5, 9, 20, 0.52) 68%, rgba(5, 9, 20, 0.58) 100%),
+    linear-gradient(to bottom, rgba(5, 9, 20, 0.86) 0, rgba(5, 9, 20, 0.24) 150px, transparent 260px),
+    linear-gradient(to bottom, transparent 55%, rgba(5, 9, 20, 0.72) 88%, var(--bg) 100%);
+  background-size: 88px 88px, 88px 88px, cover, cover, cover;
+}
+.phero--image h1,
+.phero--image .lede { text-shadow: 0 2px 26px rgba(5, 9, 20, 0.9); }
 .phero h1 { margin-top: 24px; max-width: 17ch; }
 .phero .lede { margin-top: 26px; max-width: 60ch; }
 .phero__sub {

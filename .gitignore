@@ -14,6 +14,8 @@ assets/images/*
 !assets/images/hero-hall.webp
 !assets/images/hero-hall.jpg
 !assets/images/og-cover.jpg
+!assets/images/bg-*.webp
+!assets/images/bg-*.jpg
 
 # OS / editor noise
 Thumbs.db
