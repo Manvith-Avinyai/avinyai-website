@@ -45,6 +45,10 @@ PAGES = [
      'Insights | Avinyai',
      'Perspectives and practical guidance from our work across identity, cybersecurity, AI governance and intelligent platform engineering.'),
 
+    ('blogviewr', 'blogviewr.html', None,
+     'The Zero Trust Mandate | Avinyai Insights',
+     'In modern enterprise architecture, the perimeter is everywhere. We explore how to establish Zero Trust foundations across employees, applications, and cloud environments.'),
+
     ('contact', 'contact.html', 'Contact',
      'Contact Avinyai | Start a conversation',
      'Tell us what you are securing or building. We route identity, cybersecurity, AI platform and product enquiries to the right team.'),
