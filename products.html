@@ -157,7 +157,15 @@
 
 <main id="main">
 <!-- ======================================================== PAGE HERO -->
-<section class="phero">
+<section class="phero phero--image">
+  <div class="phero__backdrop" aria-hidden="true">
+    <picture>
+      <source srcset="assets/images/bg-products.webp" type="image/webp">
+      <img src="assets/images/bg-products.jpg" alt="" width="1800" height="678"
+           fetchpriority="high" decoding="async">
+    </picture>
+  </div>
+
   <div class="shell" data-reveal-group>
     <p class="eyebrow">Products</p>
     <h1>AI platforms become powerful when they're <span class="hl">built for real problems</span>.</h1>

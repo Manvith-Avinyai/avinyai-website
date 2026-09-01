@@ -43,6 +43,32 @@ python -m http.server 8000
 GitHub Pages serves `main` from the repository root. Push to `main` to deploy.
 `.nojekyll` disables Jekyll processing; `CNAME` binds the custom domain.
 
+## Imagery
+
+Page backdrops live in `assets/images/bg-*.webp` with JPEG fallbacks. All are
+pre-treated (duotone toward the brand blues, contrast and highlight bloom kept,
+light blur) so no runtime CSS filters are needed. Full-resolution sources stay
+local in `assets/images/_src/` and are not published.
+
+Three are stock photographs from Unsplash, free to use under the Unsplash
+licence:
+
+- Products — hospital corridor by Tasha Kostyuk (`Pk-KuizxQv8`)
+- AI Communications Platform — headset by Petr Machacek (`BeVGrXEktIk`)
+- Contact — modern office by Irshad Pathan (`bdeLBIPYUrE`)
+
+Two images were deliberately excluded and should stay excluded:
+
+- A security-operations render with "SOC 2 CERTIFIED" legible on a monitor —
+  publishing it asserts a compliance certification.
+- The unclipped consulting-team render, whose wall display showed a fabricated
+  cybersecurity dashboard. The version in use is cropped below it.
+
+Text contrast over every backdrop is verified at 1440/1280/1024/768/390:
+headlines at or above 3:1, supporting copy at or above 4.5:1. Below 1024 the
+copy spans the full column, so the left-weighted scrim is swapped for a flat
+one — check both if you change an image.
+
 ## Messaging guardrails
 
 From the August 2026 content blueprint. These are positioning constraints, not

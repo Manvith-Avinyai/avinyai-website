@@ -50,6 +50,16 @@
   .phero { padding: 144px 0 76px; }
   .phero h1 { max-width: none; }
 
+  /* Single column from here down: copy spans the full width, so the
+     left-weighted scrim is replaced by a flat one. */
+  .phero__backdrop::after {
+    background-image:
+      linear-gradient(to right, rgba(126, 158, 205, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(126, 158, 205, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(5, 9, 20, 0.90) 0, rgba(5, 9, 20, 0.80) 120px, rgba(5, 9, 20, 0.80) 70%, var(--bg) 100%);
+    background-size: 88px 88px, 88px 88px, cover;
+  }
+
   .zt__grid { gap: 48px; }
   .contact__info { position: static; }
   .contact__form { padding: 30px; }
